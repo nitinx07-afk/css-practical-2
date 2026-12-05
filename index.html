@@ -1,198 +1,443 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chai Corner | Fresh Chai & Snacks</title>
+    <title>Chai Corner | A Cup Full of Happiness</title>
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-    <!-- Navigation -->
-    <header>
+    <!-- NAVBAR -->
+    <header class="header">
         <nav class="navbar">
-            <h2 class="logo">☕ Chai Corner</h2>
+            <a href="#home" class="logo">
+                <span class="logo-icon">☕</span>
+                Chai<span>Corner.</span>
+            </a>
 
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
+                <li><a href="#about">Our Story</a></li>
                 <li><a href="#menu">Menu</a></li>
                 <li><a href="#reviews">Reviews</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
+
+            <a href="#menu" class="nav-btn">Explore Menu ↗</a>
         </nav>
     </header>
 
-    <!-- Hero Section -->
+    <!-- HERO SECTION -->
     <section class="hero" id="home">
+
+        <div class="hero-overlay"></div>
+
         <div class="hero-content">
-            <p class="welcome">WELCOME TO</p>
-            <h1>Chai Corner</h1>
-            <h3>Every Sip Tells a Story!</h3>
+
+            <span class="eyebrow">
+                ✦ FRESHLY BREWED, ALWAYS LOVED
+            </span>
+
+            <h1>
+                Life happens,<br>
+                <span>Chai helps.</span>
+            </h1>
 
             <p>
-                Fresh chai, hot snacks and happy conversations
-                since 2025.
+                A little warmth, a little happiness and a whole
+                lot of love in every cup. Your favourite corner
+                for chai, conversations and memories.
             </p>
 
-            <a href="#menu" class="btn">Explore Our Menu</a>
+            <div class="hero-buttons">
+                <a href="#menu" class="primary-btn">
+                    Discover Our Menu →
+                </a>
+
+                <a href="#about" class="secondary-btn">
+                    Our Story
+                </a>
+            </div>
+
+            <div class="hero-note">
+                <span>✦</span> Made fresh. Served with love.
+            </div>
+
         </div>
+
+        <div class="hero-bottom">
+            <span>GOOD CHAI. GOOD VIBES.</span>
+            <span>SCROLL TO EXPLORE ↓</span>
+        </div>
+
     </section>
 
-    <!-- About Section -->
+    <!-- FEATURES -->
+    <section class="features">
+
+        <div class="feature">
+            <span>🍃</span>
+            <div>
+                <h3>Fresh Ingredients</h3>
+                <p>Freshness in every sip</p>
+            </div>
+        </div>
+
+        <div class="feature">
+            <span>☕</span>
+            <div>
+                <h3>Made with Love</h3>
+                <p>Every cup, a little happiness</p>
+            </div>
+        </div>
+
+        <div class="feature">
+            <span>🤎</span>
+            <div>
+                <h3>Happy Moments</h3>
+                <p>Made for great conversations</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
     <section class="about section" id="about">
-        <h2>About Us</h2>
+
+        <div class="about-image">
+            <img
+                src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=1000"
+                alt="A warm cup of freshly brewed tea">
+
+            <div class="image-label">
+                <span>🤎</span>
+                <div>
+                    <strong>Brewing Happiness</strong>
+                    <small>One cup at a time</small>
+                </div>
+            </div>
+        </div>
+
         <div class="about-content">
-            <div class="about-text">
-                <h3>More Than Just a Cup of Chai!</h3>
-                <p>
-                    Chai Corner started as a small tea stall near the
-                    college gate. Today it is a cosy café where students,
-                    families and friends come together.
-                </p>
-                <p>
-                    We make every cup of chai with fresh milk,
-                    real spices and lots of love. Our snacks are
-                    prepared fresh every morning.
-                </p>
-            </div>
-            <div class="about-image">
-                <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=700"
-                     alt="Fresh cup of tea">
-            </div>
+
+            <span class="section-tag">OUR LITTLE STORY</span>
+
+            <h2>
+                Not just chai.<br>
+                <span>A feeling.</span>
+            </h2>
+
+            <p>
+                Chai Corner started with a simple thought:
+                happiness can be found in the smallest things,
+                especially in a warm cup of chai.
+            </p>
+
+            <p>
+                From college friends to families and chai lovers,
+                we bring people together with fresh beverages,
+                delicious snacks and a welcoming atmosphere.
+            </p>
+
+            <a href="#menu" class="text-link">
+                Taste the difference →
+            </a>
+
         </div>
+
     </section>
 
-    <!-- Menu Section -->
+    <!-- MENU SECTION -->
     <section class="menu section" id="menu">
-        <h2>Our Special Menu</h2>
-        <p class="subtitle">Freshness and flavour in every bite!</p>
 
-        <div class="menu-container">
+        <div class="section-heading">
+            <span class="section-tag">MADE FRESH FOR YOU</span>
+            <h2>Our <span>Favourite</span> Things</h2>
+            <p>Good food, great chai and flavours worth coming back for.</p>
+        </div>
+
+        <div class="menu-grid">
 
             <div class="menu-card">
-                <div class="food-icon">🍵</div>
-                <h3>Masala Chai</h3>
-                <p>Strong tea with ginger, cardamom and fresh milk.</p>
-                <h4>₹11</h4>
+                <div class="menu-image">
+                    <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=600"
+                         alt="Masala chai">
+                    <span class="popular">BESTSELLER</span>
+                </div>
+                <div class="menu-info">
+                    <div class="menu-title">
+                        <h3>Masala Chai</h3>
+                        <span>₹11</span>
+                    </div>
+                    <p>Traditional chai with ginger and aromatic spices.</p>
+                    <div class="menu-bottom">
+                        <small>☕ HOT & FRESH</small>
+                        <span>♡</span>
+                    </div>
+                </div>
             </div>
 
             <div class="menu-card">
-                <div class="food-icon">☕</div>
-                <h3>Filter Coffee</h3>
-                <p>South Indian coffee, frothy and full of flavour.</p>
-                <h4>₹7</h4>
+                <div class="menu-image">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600"
+                         alt="Filter coffee">
+                </div>
+                <div class="menu-info">
+                    <div class="menu-title">
+                        <h3>Filter Coffee</h3>
+                        <span>₹7</span>
+                    </div>
+                    <p>Rich South Indian coffee with a creamy finish.</p>
+                    <div class="menu-bottom">
+                        <small>☕ COFFEE LOVE</small>
+                        <span>♡</span>
+                    </div>
+                </div>
             </div>
 
             <div class="menu-card">
-                <div class="food-icon">🥪</div>
-                <h3>Veg Sandwich</h3>
-                <p>Grilled bread with vegetables, cheese and chutney.</p>
-                <h4>₹12</h4>
+                <div class="menu-image">
+                    <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=600"
+                         alt="Vegetable sandwich">
+                </div>
+                <div class="menu-info">
+                    <div class="menu-title">
+                        <h3>Veg Sandwich</h3>
+                        <span>₹12</span>
+                    </div>
+                    <p>Fresh vegetables, cheese and delicious chutney.</p>
+                    <div class="menu-bottom">
+                        <small>🥪 FRESHLY MADE</small>
+                        <span>♡</span>
+                    </div>
+                </div>
             </div>
 
             <div class="menu-card">
-                <div class="food-icon">🥟</div>
-                <h3>Samosa</h3>
-                <p>Crispy samosa filled with spicy potato masala.</p>
-                <h4>₹10</h4>
+                <div class="menu-image">
+                    <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600"
+                         alt="Crispy samosas">
+                </div>
+                <div class="menu-info">
+                    <div class="menu-title">
+                        <h3>Crispy Samosa</h3>
+                        <span>₹10</span>
+                    </div>
+                    <p>Golden crispy pastry with spicy potato filling.</p>
+                    <div class="menu-bottom">
+                        <small>🥟 CRUNCHY BITE</small>
+                        <span>♡</span>
+                    </div>
+                </div>
             </div>
 
             <div class="menu-card">
-                <div class="food-icon">🍪</div>
-                <h3>Butter Cookies</h3>
-                <p>Homemade cookies, perfect with a cup of chai.</p>
-                <h4>₹6</h4>
+                <div class="menu-image">
+                    <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600"
+                         alt="Butter cookies">
+                </div>
+                <div class="menu-info">
+                    <div class="menu-title">
+                        <h3>Butter Cookies</h3>
+                        <span>₹6</span>
+                    </div>
+                    <p>Delicious buttery cookies for your tea break.</p>
+                    <div class="menu-bottom">
+                        <small>🍪 SWEET MOMENT</small>
+                        <span>♡</span>
+                    </div>
+                </div>
             </div>
 
             <div class="menu-card">
-                <div class="food-icon">🍋</div>
-                <h3>Lemon Iced Tea</h3>
-                <p>Chilled tea with fresh lemon and mint.</p>
-                <h4>Sold Out</h4>
-            </div>
-
-            <div class="menu-card">
-                <div class="food-icon">🍿</div>
-                <h3>Popcorn</h3>
-                <p>Fresh and crunchy salted popcorn.</p>
-                <h4>₹12</h4>
+                <div class="menu-image">
+                    <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600"
+                         alt="Refreshing iced tea">
+                </div>
+                <div class="menu-info">
+                    <div class="menu-title">
+                        <h3>Lemon Iced Tea</h3>
+                        <span>Sold Out</span>
+                    </div>
+                    <p>Refreshing chilled tea with lemon and mint.</p>
+                    <div class="menu-bottom">
+                        <small>🍋 COOL & REFRESHING</small>
+                        <span>♡</span>
+                    </div>
+                </div>
             </div>
 
         </div>
+
+        <div class="menu-footer">
+            <p>Every item is made with care and served with a smile.</p>
+        </div>
+
     </section>
 
-    <!-- Student Offer -->
-    <section class="offer">
-        <h2>🎉 Special Student Offer!</h2>
-        <p>Show your college ID and get <strong>10% OFF</strong>
-           on every order!</p>
+    <!-- STUDENT OFFER -->
+    <section class="student-offer">
+
+        <div class="offer-content">
+            <span class="offer-tag">A LITTLE SOMETHING FOR STUDENTS</span>
+
+            <h2>
+                Good grades?<br>
+                Get <span>good discounts!</span>
+            </h2>
+
+            <p>
+                College life is better with chai.
+                Show your college ID and enjoy a special
+                student discount on your order.
+            </p>
+
+            <div class="discount">
+                <strong>10%</strong>
+                <span>OFF ON EVERY ORDER</span>
+            </div>
+
+            <a href="#contact" class="offer-btn">
+                Come Visit Us →
+            </a>
+        </div>
+
+        <div class="offer-decoration">
+            <div class="offer-circle">
+                <span>☕</span>
+                <p>CHAI<br>TIME!</p>
+            </div>
+        </div>
+
     </section>
 
-    <!-- Reviews -->
+    <!-- REVIEWS -->
     <section class="reviews section" id="reviews">
-        <h2>What People Say</h2>
-        <p class="subtitle">Our customers make us special.</p>
 
-        <div class="review-container">
+        <div class="section-heading">
+            <span class="section-tag">KIND WORDS</span>
+            <h2>Made Special by <span>You</span></h2>
+            <p>Nothing makes us happier than your happy moments.</p>
+        </div>
+
+        <div class="review-grid">
 
             <div class="review-card">
                 <div class="stars">★★★★★</div>
-                <p>"Best masala chai in the city! I come here every evening."</p>
-                <h4>— Sharvan</h4>
+                <p>
+                    "Best masala chai in the city! I come here
+                    every evening with my friends."
+                </p>
+                <div class="review-author">
+                    <div class="avatar">S</div>
+                    <div>
+                        <h4>Sharvan</h4>
+                        <small>Chai Lover</small>
+                    </div>
+                </div>
             </div>
 
             <div class="review-card">
                 <div class="stars">★★★★★</div>
-                <p>"The samosas are super crispy and the staff is friendly."</p>
-                <h4>— Krish</h4>
+                <p>
+                    "The samosas are super crispy and the
+                    atmosphere is so welcoming."
+                </p>
+                <div class="review-author">
+                    <div class="avatar">K</div>
+                    <div>
+                        <h4>Krish</h4>
+                        <small>Happy Customer</small>
+                    </div>
+                </div>
             </div>
 
             <div class="review-card">
                 <div class="stars">★★★★★</div>
-                <p>"Perfect place to study with friends. Cheap and tasty."</p>
-                <h4>— Jaivardhan</h4>
-            </div>
-
-            <div class="review-card">
-                <div class="stars">★★★★★</div>
-                <p>"Filter coffee reminds me of my grandmother's kitchen."</p>
-                <h4>— Arjun</h4>
+                <p>
+                    "Perfect place to spend time with friends.
+                    Affordable, tasty and lovely!"
+                </p>
+                <div class="review-author">
+                    <div class="avatar">J</div>
+                    <div>
+                        <h4>Jaivardhan</h4>
+                        <small>Student</small>
+                    </div>
+                </div>
             </div>
 
         </div>
+
     </section>
 
-    <!-- Contact -->
+    <!-- CONTACT SECTION -->
     <section class="contact section" id="contact">
-        <h2>Visit Us</h2>
 
-        <div class="contact-container">
+        <div class="section-heading">
+            <span class="section-tag">COME SAY HELLO</span>
+            <h2>Your Favourite <span>Corner</span></h2>
+            <p>We are always happy to serve you!</p>
+        </div>
+
+        <div class="contact-grid">
+
             <div class="contact-card">
-                <h3>📍 Address</h3>
+                <span>📍</span>
+                <h3>Find Us</h3>
                 <p>12, College Road,<br>Near City Library</p>
             </div>
 
             <div class="contact-card">
-                <h3>⏰ Timings</h3>
-                <p>Mon – Sat: 8 AM – 10 PM<br>Sunday: Closed</p>
+                <span>🕒</span>
+                <h3>Opening Hours</h3>
+                <p>Monday – Saturday<br>8 AM – 10 PM</p>
             </div>
 
             <div class="contact-card">
-                <h3>📞 Call Us</h3>
+                <span>📞</span>
+                <h3>Call Us</h3>
                 <p>+91 98765 43210</p>
             </div>
+
         </div>
+
+        <div class="contact-message">
+            <h3>Life is short. Make it sweeter with chai. 🤎</h3>
+        </div>
+
     </section>
 
-    <!-- Footer -->
-    <footer>
-        <h2>☕ Chai Corner</h2>
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a href="#home" class="logo">
+            ☕ Chai<span>Corner.</span>
+        </a>
+
         <p>Good Chai. Good Food. Great Memories.</p>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-line"></div>
+
         <p class="copyright">
-            © 2026 Chai Corner. Made with ❤️ and CSS.
+            © 2026 Chai Corner. Made with 🤎 and passion.
         </p>
+
     </footer>
 
 </body>
